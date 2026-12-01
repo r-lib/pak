@@ -26,7 +26,7 @@ pak::pkg_install("tibble")
 
     #> ✔ Loading metadata database ... done
     #>
-    #> → Package library at /tmp/Rtmptz1PIl/file2b4271551392.
+    #> → Package library at /tmp/RtmpRoDULp/file2b1930370bd6.
     #> → Will install 10 packages.
     #> → Will download 10 CRAN packages (4.25 MB).
     #> + cli         3.6.6  [bld][cmp][dl] (644.13 kB)
@@ -45,43 +45,43 @@ pak::pkg_install("tibble")
     #> ✔ Got glue 1.8.1 (source) (129.79 kB)
     #> ✔ Got pkgconfig 2.0.3 (source) (6.08 kB)
     #> ✔ Got cli 3.6.6 (source) (644.13 kB)
-    #> ✔ Got magrittr 2.0.5 (source) (281.81 kB)
-    #> ✔ Got rlang 1.3.0 (source) (784.08 kB)
-    #> ✔ Got utf8 1.2.6 (source) (243.86 kB)
     #> ✔ Got pillar 1.11.1 (source) (409.51 kB)
+    #> ✔ Got magrittr 2.0.5 (source) (281.81 kB)
+    #> ✔ Got utf8 1.2.6 (source) (243.86 kB)
     #> ✔ Got tibble 3.3.1 (source) (557.13 kB)
+    #> ✔ Got rlang 1.3.0 (source) (784.08 kB)
     #> ✔ Got vctrs 0.7.3 (source) (1.08 MB)
     #> ℹ Building cli 3.6.6
     #> ℹ Building glue 1.8.1
     #> ℹ Building magrittr 2.0.5
     #> ℹ Building pkgconfig 2.0.3
-    #> ✔ Built pkgconfig 2.0.3 (2.6s)
+    #> ✔ Built pkgconfig 2.0.3 (1.4s)
     #> ℹ Building rlang 1.3.0
-    #> ✔ Built magrittr 2.0.5 (2.8s)
+    #> ✔ Built magrittr 2.0.5 (2.3s)
     #> ℹ Building utf8 1.2.6
-    #> ✔ Built glue 1.8.1 (3s)
-    #> ✔ Installed glue 1.8.1  (1s)
-    #> ✔ Installed magrittr 2.0.5  (1s)
+    #> ✔ Built glue 1.8.1 (4s)
+    #> ✔ Installed glue 1.8.1  (46ms)
+    #> ✔ Installed magrittr 2.0.5  (40ms)
     #> ✔ Installed pkgconfig 2.0.3  (1s)
-    #> ✔ Built utf8 1.2.6 (6.3s)
-    #> ✔ Installed utf8 1.2.6  (32ms)
-    #> ✔ Built cli 3.6.6 (14.2s)
-    #> ✔ Installed cli 3.6.6  (60ms)
-    #> ✔ Built rlang 1.3.0 (14.2s)
-    #> ✔ Installed rlang 1.3.0  (1s)
+    #> ✔ Built utf8 1.2.6 (5.6s)
+    #> ✔ Installed utf8 1.2.6  (1s)
+    #> ✔ Built cli 3.6.6 (14s)
+    #> ✔ Installed cli 3.6.6  (30ms)
+    #> ✔ Built rlang 1.3.0 (14.4s)
+    #> ✔ Installed rlang 1.3.0  (31ms)
     #> ℹ Building lifecycle 1.0.5
     #> ✔ Built lifecycle 1.0.5 (1.4s)
     #> ✔ Installed lifecycle 1.0.5  (1s)
     #> ℹ Building vctrs 0.7.3
-    #> ✔ Built vctrs 0.7.3 (25.9s)
-    #> ✔ Installed vctrs 0.7.3  (1s)
+    #> ✔ Built vctrs 0.7.3 (26s)
+    #> ✔ Installed vctrs 0.7.3  (44ms)
     #> ℹ Building pillar 1.11.1
-    #> ✔ Built pillar 1.11.1 (3.3s)
+    #> ✔ Built pillar 1.11.1 (3.2s)
     #> ✔ Installed pillar 1.11.1  (1s)
     #> ℹ Building tibble 3.3.1
-    #> ✔ Built tibble 3.3.1 (3.1s)
-    #> ✔ Installed tibble 3.3.1  (1s)
-    #> ✔ 1 pkg + 9 deps: added 10, dld 10 (4.25 MB) [1m 3.2s]
+    #> ✔ Built tibble 3.3.1 (3s)
+    #> ✔ Installed tibble 3.3.1  (27ms)
+    #> ✔ 1 pkg + 9 deps: added 10, dld 10 (4.25 MB) [59.7s]
 
 #### Install packages from GitHub
 
@@ -92,7 +92,7 @@ pak::pkg_install("tidyverse/tibble")
 
 
     #>
-    #> → Package library at /tmp/Rtmptz1PIl/file2b4271551392.
+    #> → Package library at /tmp/RtmpRoDULp/file2b1930370bd6.
     #> → Will update 1 package.
     #> → The package (0 B) is cached.
     #> + tibble 3.3.1 → 3.3.1.9033 [bld][cmp] (GitHub: 626b255)
@@ -100,11 +100,11 @@ pak::pkg_install("tidyverse/tibble")
     #> ℹ No downloads are needed, 1 pkg is cached
     #> ✔ Got tibble 3.3.1.9033 (source) (1.41 MB)
     #> ℹ Packaging tibble 3.3.1.9033
-    #> ✔ Packaged tibble 3.3.1.9033 (799ms)
+    #> ✔ Packaged tibble 3.3.1.9033 (805ms)
     #> ℹ Building tibble 3.3.1.9033
-    #> ✔ Built tibble 3.3.1.9033 (2.8s)
+    #> ✔ Built tibble 3.3.1.9033 (2.9s)
     #> ✔ Installed tibble 3.3.1.9033 (github::tidyverse/tibble@626b255) (1s)
-    #> ✔ 1 pkg + 9 deps: kept 9, upd 1, dld 1 (NA B) [6.5s]
+    #> ✔ 1 pkg + 9 deps: kept 9, upd 1, dld 1 (NA B) [6.7s]
 
 #### Look up dependencies
 
@@ -163,7 +163,7 @@ pak::local_install("cli")
 
 
     #>
-    #> → Package library at /tmp/Rtmptz1PIl/file2b4271551392.
+    #> → Package library at /tmp/RtmpRoDULp/file2b1930370bd6.
     #> → Will update 1 package.
     #> → The package (0 B) is cached.
     #> + cli 3.6.6 → 3.6.6 [bld][cmp]
@@ -173,9 +173,9 @@ pak::local_install("cli")
     #> ℹ Packaging cli 3.6.6
     #> ✔ Packaged cli 3.6.6 (1.5s)
     #> ℹ Building cli 3.6.6
-    #> ✔ Built cli 3.6.6 (10.5s)
-    #> ✔ Installed cli 3.6.6 (local) (37ms)
-    #> ✔ 1 pkg: upd 1, dld 1 (644.13 kB) [12.7s]
+    #> ✔ Built cli 3.6.6 (10s)
+    #> ✔ Installed cli 3.6.6 (local) (1s)
+    #> ✔ 1 pkg: upd 1, dld 1 (644.13 kB) [13.2s]
 
 ## 🔗 Quick links (start here if in doubt!)
 
