@@ -1,6 +1,6 @@
 Package: zip
 Title: Cross-Platform 'zip' Compression
-Version: 3.0.1.9000
+Version: 3.0.2.9000
 Authors@R: c(
     person("Gábor", "Csárdi", , "csardi.gabor@gmail.com", role = c("aut", "cre")),
     person("Kuba", "Podgórski", role = "ctb"),
@@ -28,7 +28,7 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-07-15 14:04:09 UTC; gaborcsardi
+Packaged: 2026-12-01 09:03:52 UTC; gaborcsardi
 Author: Gábor Csárdi [aut, cre],
   Kuba Podgórski [ctb],
   Rich Geldreich [ctb],
