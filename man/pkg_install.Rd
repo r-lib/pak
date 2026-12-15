@@ -221,8 +221,10 @@ pak will have cached the prior install.
 \link{The dependency solver}.
 
 Other package functions:
+\code{\link[=bundle_install]{bundle_install()}},
 \code{\link[=lib_status]{lib_status()}},
 \code{\link[=pak]{pak()}},
+\code{\link[=pkg_bundle]{pkg_bundle()}},
 \code{\link[=pkg_deps]{pkg_deps()}},
 \code{\link[=pkg_deps_tree]{pkg_deps_tree()}},
 \code{\link[=pkg_download]{pkg_download()}},

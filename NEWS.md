@@ -1,5 +1,10 @@
 # pak (development version)
 
+* New `pkg_bundle()` function to download packages and their dependencies
+  into a single zip file, and new `bundle_install()` function to install
+  such a bundle, e.g. on a machine without internet access (#511,
+  @drmowinckels).
+
 # pak 0.11.2
 
 * `pkg_remove()` now accepts a character vector of packages, as documented

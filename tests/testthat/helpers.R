@@ -70,3 +70,42 @@ transform_tempfile <- function(x) {
   x <- sub("file[a-zA-Z0-9]+", "<tempfile>", x)
   x
 }
+
+local_source_repo <- function(envir = parent.frame()) {
+  repo <- test_temp_dir(envir = envir)
+  contrib <- file.path(repo, "src", "contrib")
+  dir.create(contrib, recursive = TRUE)
+  src <- test_temp_dir(envir = envir)
+  make <- function(name, imports = NULL) {
+    dir.create(file.path(src, name))
+    writeLines(
+      c(
+        paste("Package:", name),
+        "Version: 1.0.0",
+        "Title: Test Package",
+        "Description: Test package.",
+        "License: MIT",
+        if (!is.null(imports)) paste("Imports:", imports)
+      ),
+      file.path(src, name, "DESCRIPTION")
+    )
+    writeLines("", file.path(src, name, "NAMESPACE"))
+    withr::local_dir(src)
+    utils::tar(
+      file.path(contrib, paste0(name, "_1.0.0.tar.gz")),
+      name,
+      compression = "gzip"
+    )
+  }
+  make("paktesta", imports = "paktestb")
+  make("paktestb")
+  tools::write_PACKAGES(contrib, type = "source")
+  url <- bundle_repo_url(repo)
+  withr::local_options(
+    repos = c(CRAN = url),
+    pkg.cran_mirror = url,
+    pkg.use_bioconductor = FALSE,
+    .local_envir = envir
+  )
+  repo
+}
