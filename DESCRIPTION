@@ -99,7 +99,8 @@ Suggests:
     testthat (>= 3.2.0),
     webfakes,
     withr,
-    yaml
+    yaml,
+    zip
 Biarch: true
 ByteCompile: true
 Config/build/extra-sources: configure*

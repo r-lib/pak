@@ -55,6 +55,8 @@ reference:
 - subtitle: Download
   contents:
   - pkg_download
+  - pkg_bundle
+  - bundle_install
 - subtitle: Metadata
   contents:
   - pkg_history

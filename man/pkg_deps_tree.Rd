@@ -152,8 +152,10 @@ Draw the dependency tree of a package
 
 \seealso{
 Other package functions:
+\code{\link[=bundle_install]{bundle_install()}},
 \code{\link[=lib_status]{lib_status()}},
 \code{\link[=pak]{pak()}},
+\code{\link[=pkg_bundle]{pkg_bundle()}},
 \code{\link[=pkg_deps]{pkg_deps()}},
 \code{\link[=pkg_download]{pkg_download()}},
 \code{\link[=pkg_install]{pkg_install()}},
