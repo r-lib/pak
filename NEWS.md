@@ -2,7 +2,8 @@
 
 * New `pkg_bundle()` function to download packages and their dependencies
   into a single zip file, and new `bundle_install()` function to install
-  such a bundle, e.g. on a machine without internet access (#511).
+  such a bundle, e.g. on a machine without internet access (#511,
+  @drmowinckels).
 
 # pak 0.11.2
 

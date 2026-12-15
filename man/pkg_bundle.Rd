@@ -13,7 +13,8 @@ pkg_bundle(
 )
 }
 \arguments{
-\item{pkg}{Package names or package references, see \code{\link[=pkg_download]{pkg_download()}}.}
+\item{pkg}{Package names or package references. Only packages from
+CRAN-like repositories can be bundled.}
 
 \item{bundle}{Path of the zip file to create. An existing file is
 overwritten.}

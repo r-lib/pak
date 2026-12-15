@@ -5,7 +5,6 @@
 #' move to another machine, e.g. one without internet access, and install
 #' there with [bundle_install()].
 #'
-#' @details
 #' The bundle is a zipped CRAN-like repository. If pak is not available on
 #' the other machine, then unzip the bundle and use it as a repository:
 #'
@@ -25,7 +24,8 @@
 #' Note that `dependencies` defaults to `NA` here, so the bundle includes
 #' the hard dependencies of `pkg`, unlike [pkg_download()].
 #'
-#' @param pkg Package names or package references, see [pkg_download()].
+#' @param pkg Package names or package references. Only packages from
+#'   CRAN-like repositories can be bundled.
 #' @param bundle Path of the zip file to create. An existing file is
 #'   overwritten.
 #' @inheritParams pkg_download
@@ -55,7 +55,7 @@ pkg_bundle <- function(
   platforms = NULL,
   r_versions = NULL
 ) {
-  stopifnot(is.character(bundle), length(bundle) == 1, !is.na(bundle))
+  stopifnot(is_string(bundle))
   args <- list(
     pkg = pkg,
     bundle = file.path(
@@ -174,15 +174,10 @@ bundle_install <- function(
   upgrade = FALSE,
   ask = interactive()
 ) {
-  stopifnot(is.character(bundle), length(bundle) == 1, file.exists(bundle))
+  stopifnot(is_string(bundle), file.exists(bundle))
   dir.create(repo <- tempfile("pak-bundle-"))
-  on.exit(unlink(repo, recursive = TRUE), add = TRUE)
+  on.exit(rimraf(repo), add = TRUE)
   utils::unzip(bundle, exdir = repo)
-
-  pkgs <- bundle_packages(repo)
-  if (length(pkgs) == 0) {
-    stop("No packages found in bundle '", bundle, "', is it a pak bundle?")
-  }
 
   url <- bundle_repo_url(repo)
   old <- options(
@@ -191,18 +186,12 @@ bundle_install <- function(
     pkg.use_bioconductor = FALSE
   )
   on.exit(options(old), add = TRUE)
-  pkg_install(pkgs, lib = lib, upgrade = upgrade, ask = ask)
-}
+  pkgs <- unique(meta_list()$package)
+  if (length(pkgs) == 0) {
+    stop("No packages found in bundle '", bundle, "', is it a pak bundle?")
+  }
 
-bundle_packages <- function(repo) {
-  index <- list.files(
-    repo,
-    pattern = "^PACKAGES$",
-    recursive = TRUE,
-    full.names = TRUE
-  )
-  pkgs <- lapply(index, read.dcf, fields = "Package")
-  sort(unique(as.character(unlist(pkgs))))
+  pkg_install(pkgs, lib = lib, upgrade = upgrade, ask = ask)
 }
 
 bundle_repo_url <- function(repo) {
