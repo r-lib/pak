@@ -9,27 +9,27 @@
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7433544,
-          "digest": "sha256:9ab039a9a68ad1848d292a2dac5c149acb5c4c4ce81a07f74279d067879fe4de"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7433818,
+          "digest": "sha256:4d09930678892a44f74304955d56e7f616acf34e1395b506a6c0a17e2426e919"
         },
         {
           "r.platform": "aarch64-apple-darwin20",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 7427199,
-          "digest": "sha256:8b474b03cb7c7232671f6d13d8a859a63e1e7dc9c1ddb73a55be11341fe0c994"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 7426843,
+          "digest": "sha256:746bc5a176d8635da2bb50e07276e7b7b9994d65261798ed4a30b11a43b16775"
         },
         {
           "r.platform": "x86_64-apple-darwin17.0",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7493415,
-          "digest": "sha256:fb345378dc6cf95405aa4335600f35f2a43b010cd665334ce2d9898699ea4678"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7494987,
+          "digest": "sha256:c1b44061eea37d4d4f8ec92b81b54cb39986252aa2f1d7c4ebe241eaa1b0c469"
         },
         {
           "r.platform": "x86_64-apple-darwin17.0",
@@ -54,9 +54,9 @@
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7449607,
-          "digest": "sha256:08b51b9c2af195c28f2235d8ef4d370c3b2e0b88b6ffbf2cc9e51c507260fc53"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7449731,
+          "digest": "sha256:8fe911ccc11c2f8e703460c52e1d4396bd7dd894725c298809637915c8d1d211"
         },
         {
           "r.platform": "x86_64-apple-darwin15.6.0",
@@ -72,270 +72,270 @@
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 12849536,
-          "digest": "sha256:74d57c2e40a6bde5667d9ee014668a76e6c7840bdd68ff0cfa0efd5e9e721070"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 12847407,
+          "digest": "sha256:1cfb19c31b64a412d6c0505d861afa3b71f08d5b8bf433f5465479fa834617aa"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "3.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 12898880,
-          "digest": "sha256:2b5a6b50497678bc036d82cb2dd9e0aff7ec2b9c606b3407c746e4d3e11d7740"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 12900266,
+          "digest": "sha256:aeb7d7640932921c84ca6a73a99d1a2624798922e523c9afdf8aca1c42bc74b7"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 14224601,
-          "digest": "sha256:6af16a8f903bc0af75feef4701ac81a644e2ebf35b6c225cb786f53a749c98a0"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 14227053,
+          "digest": "sha256:72976c8aa62b90c223d24b70a76ecac0a7ac05a2e4d0cb899d9b3de0ed33d3d5"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 14257119,
-          "digest": "sha256:b863ff1992d84bcb3920d32918bd61960074c5e581bac45da251645f1956b3b0"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 14257018,
+          "digest": "sha256:c50b4cec0289d890afa6cfefa70c4a834ff64e516fdbfd3768c5f9a9be264f24"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11074903,
-          "digest": "sha256:d67acde0436c239654d17f2523d835ccb9eddf50e220466245559bd14bc7081b"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11075067,
+          "digest": "sha256:05b1e686d6ea20401b726a5a18b85b86f03e0fea20662b8ec1865bdb0f9a0ad0"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10276564,
-          "digest": "sha256:682e31c2d5aed6b468f3ca53709c10959dffaddf310efc9e4ad91b551dacb331"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10290031,
+          "digest": "sha256:abe6002163caf6ccb15013922997a4436196f0497d3f6a497fe6a12301fa4382"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "3.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9869169,
-          "digest": "sha256:eeba85df167d9271af633504d7aaad631e929357b0f72d8c36529c67f32704ba"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9877897,
+          "digest": "sha256:845cd7864a85516580d5c29b87fdd3fbd6ac817dc2918de424b12568c9e4e4da"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9871603,
-          "digest": "sha256:2e780050e25d10fd79a83919d403d2466cbb5fe1463154abad072a16716dc60f"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9868700,
+          "digest": "sha256:b63e0752db51da157c3dbba6aabb73816008e4b4f228d6cc70aedce2b95a6561"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9876447,
-          "digest": "sha256:621e0cccb59066033f1d2d4714f80ef288d27e973cfa1732933921b87d710066"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9876605,
+          "digest": "sha256:d5bdfc55d5c50a746a076e50f2e762a23a53252bfc9ac073f518296ce3539e64"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9865809,
-          "digest": "sha256:7183c7e3d73452b065452d996bca64f72b77afe1f532d8d01e1a8b5573012dfa"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9859524,
+          "digest": "sha256:5afc3c2460d6d528290d252f6bd08d94cfdcddf24853d58dc3f8f61f5a79ae4d"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "3.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10161427,
-          "digest": "sha256:f1d5bd84063dece452d44a5468a08fddb0f8311e64a20aab9bb280671ec55bf0"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10154518,
+          "digest": "sha256:8565893bee6d8255f6c756dd641b2017ad224b79925e46c3e5bc7915bf8f5154"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10149786,
-          "digest": "sha256:2d75cd3c03b0982d5d0bfb144319b9638649f95b800e3102107da1b923d04a45"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10148278,
+          "digest": "sha256:6c45baef80670e8513ab39b0098bb49e01c5ed13e85e41377a9056da13a66dcc"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10151740,
-          "digest": "sha256:590cc2c96b0847ed32b2881c72207d282a55874b9330bf890784d769e5cf1131"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10153247,
+          "digest": "sha256:943a8fdc24713a1b55520b493acb8bebba69bf50eabbb19a05d5f6895e6ee9a6"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10154178,
-          "digest": "sha256:10756ef750d496c914de41679df9e3764f947d4400a891915d8ef4eaed49860f"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10154815,
+          "digest": "sha256:be84cb9566556492c2557c1d5e699618749fa02d5a00764a83ca303fbf62f0e1"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10228518,
-          "digest": "sha256:2103fd4c48133366dcac2c72d59496df8ef0770deef8b4ca26e0379f6c0e8cdb"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10227152,
+          "digest": "sha256:3f7c523263f53584affc3666516e5a86c014916520d1819925a059f14f7e423d"
         },
         {
           "r.platform": "aarch64-apple-darwin20",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 7427263,
-          "digest": "sha256:1537bc57e4d247121785cd6796025be2cbc0825b1120471eca5737db63f0c6a4"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 7427269,
+          "digest": "sha256:53446aec9d475385b111b6441dabc2790fee0fae9aa40d95a660e49191dd8b6a"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10150676,
-          "digest": "sha256:d208e9bc3a44f5d70b5f1a58000ee70db36c9c958dab8e8cc8599f97df00b5de"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10150862,
+          "digest": "sha256:37d990f2498e71537fbcddc585530b78b76bff80b57c07dd521a34476ef6bf15"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11096671,
-          "digest": "sha256:4681f89d227de5a97030e81238258b6574ff8b5c20068b04dadad2729d31df0c"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11096203,
+          "digest": "sha256:1335a91b8354b2c704df4fe4fd1735877f80a2867c135eefd341f080f1bd0e59"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9865532,
-          "digest": "sha256:865b1048ba4f4550ffa76393de1f520f4094bad3e4f06237a059df9f06d8d5c7"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9869078,
+          "digest": "sha256:c34b468f11113cd84e1b84474b3910318ed1d0529b9425b823e23aaf78809b8d"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9874846,
-          "digest": "sha256:a58acb17c222c8019c7253a8181409a5b58f6b4632a35d7e4e6809f59858a27c"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9868603,
+          "digest": "sha256:f2c9486307fdddc23828177a7afda1d843bb9c244949873800c48000e9f8cab1"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11090702,
-          "digest": "sha256:e46d4ed06aa4d05e6facd9db2a327d8d43cacfb6bc1c9ec5049774c623623ff8"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11090965,
+          "digest": "sha256:3f533e39290f3c9450d87a8e1a8518c5729472f6f822d362b7ec41715bc18a03"
         },
         {
           "r.platform": "aarch64-apple-darwin20",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:32+00:00",
-          "size": 7426944,
-          "digest": "sha256:d044435969d3f9c0b2fd4bf54f2b8d1187ea6e36add89ff0dfa850cec3b8e8a8"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 7427135,
+          "digest": "sha256:4c6e966df458bd26cd8a38add4c224fee8452dff8b2d8aab1eacfe2d8a13a50d"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10148013,
-          "digest": "sha256:69433d968012ca09ea75d59004a4ebb1c93337b0c2812e2d4272f028cf2f97f1"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10148014,
+          "digest": "sha256:52c3b8fef5694640d01daa4240bce375afa0821753c002942a5c0b4551c49514"
         },
         {
           "r.platform": "x86_64-apple-darwin20",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7492122,
-          "digest": "sha256:33205666162c0e64af16170ad99d5c00552c58c8c6fa622d7733600a69eefaf1"
+          "buildtime": "2026-12-26T12:40:12+00:00",
+          "size": 7492099,
+          "digest": "sha256:78b73301cb41acf2e10ad8bcdcf63d26a7cb3e47de772e377023bb5787aec10b"
         },
         {
           "r.platform": "x86_64-apple-darwin20",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7492865,
-          "digest": "sha256:4cc989deeb9dd0b04b03c60c66dd060d65a969e663c48e1c60fa80d113ed7aff"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7492306,
+          "digest": "sha256:d1240de71f9fe95a74d3903e90bbfb05f2005f77ea0b10d81ae61b8250481ce5"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10149673,
-          "digest": "sha256:1a6636bc088798f81672324358292557e581d0f9cf2f1cf3f5d2141a726d519e"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10153724,
+          "digest": "sha256:88dc6013bd63176e56ae3cd9bd702163a382e5a3723c796df5a237197248532f"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9871402,
-          "digest": "sha256:223fa2b6a8c9b72c92807a77d2acefaa3f2d5bec2ce2b5018488f50484289d0b"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 9874121,
+          "digest": "sha256:c5c6a7b09b9b7de7ed203f41ebeae39bf591f8f5eb24902c183ee6474adcbe9c"
         },
         {
           "r.platform": "x86_64-apple-darwin20",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7480241,
-          "digest": "sha256:afbba38aae66d2cb03a57da6805037687dec4f5476e8743650d5044763415de0"
+          "buildtime": "2026-12-26T12:40:12+00:00",
+          "size": 7480429,
+          "digest": "sha256:c04738fca3dfdab09d652dbc44165fc5bd7ebb4abe3cafb6b4e6ff0266bc11c8"
         },
         {
           "r.platform": "aarch64-apple-darwin20",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:32+00:00",
-          "size": 7414209,
-          "digest": "sha256:b7524c2ab1d488f523065af9f8d22dd0343f706582f9b29f5fdcc44627a0900e"
+          "buildtime": "2026-12-26T12:40:15+00:00",
+          "size": 7414308,
+          "digest": "sha256:438922f869d5648dadf8cea6af09ddbbf19abf056d7a836cb56b9fc0b88f4e31"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11130570,
-          "digest": "sha256:fe7defd9abea2e1deedc7b8a49255b1e4b1f0ff293cd2369f959369fe1cfd1df"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11130180,
+          "digest": "sha256:1353dbcb8f9c84de5d83f5f0f744229b2d6a47e83422ed51b7c927b322207e00"
         },
         {
           "r.platform": "amd64-portbld-freebsd13.3",
@@ -432,27 +432,27 @@
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7480937,
-          "digest": "sha256:92d2304d9f8a7128c8bbd22c431a0c701640dfd303ff88e5f7ef3d03bad8bb17"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7481028,
+          "digest": "sha256:d930958c8e7fb254b409e3dae6e20cd29a51204fb668e8610a2b156c041c6fa4"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9863045,
-          "digest": "sha256:5bc2acee2449f96433a40a5730737867957a0da528f839069e7fa481b1bb5ece"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9874824,
+          "digest": "sha256:c7fbe85f77046bdfabba31d04f094888f9b31b80c7e73df447f43070f12bbec0"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10150240,
-          "digest": "sha256:1edb6fdf81de25f1b5d6919646875534952ec51941350886c9cad6692a622497"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10150161,
+          "digest": "sha256:71674c135f93678d65fa2f0784275eb0131eadb9ae1541187378625331dc5805"
         },
         {
           "r.platform": "x86_64-portbld-dragonfly6.4",
@@ -468,9 +468,9 @@
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11132259,
-          "digest": "sha256:088180314b09f20c35deda054b2187d8ce510e79cb40ed1877dfa5365c208795"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11132902,
+          "digest": "sha256:f55592ac83070754edfd418dc74edd5d7760ca4632bd1f38e8ae69165ea2069b"
         },
         {
           "r.platform": "amd64-portbld-freebsd14.2",
@@ -522,27 +522,27 @@
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10667068,
-          "digest": "sha256:f4d74aaf6f2a6afdfe1788b49a88ee3d8d13faa45025c1df4072a832f12b890e"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10667600,
+          "digest": "sha256:6bcfa122dbbdad7557991254e7d168d8bce036ea4286fd816e71239a8b4a5207"
         },
         {
           "r.platform": "aarch64-w64-mingw32",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10668053,
-          "digest": "sha256:15d42621698dac5e10a59eaa7609ac9a4c1e09eb07ef0259487d73fd38c0e55e"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10667868,
+          "digest": "sha256:ab913b9153d60f8861920adb684292cbe2fc12720730695cda5642dd79099764"
         },
         {
           "r.platform": "aarch64-w64-mingw32",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10664232,
-          "digest": "sha256:d6d246156c35f7938554a82aabb45427073d376b77317299caca7d1a0db0198e"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10663817,
+          "digest": "sha256:d0abcc50e7fe4746b3351ce7705a1a10b6624fc1f73198bcb5b34a991c70831a"
         },
         {
           "r.platform": "amd64-portbld-freebsd14.3",
@@ -567,27 +567,27 @@
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7268704,
-          "digest": "sha256:76587c61279a2281258f6465f738cc8d8b7e4e4a1ccfd997c218a1ca6c1e4ddd"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7268640,
+          "digest": "sha256:307e83972d6021ffd52e7888cc9a134a7cdfdce49487038fff4b195da9f9da02"
         },
         {
           "r.platform": "aarch64-apple-darwin23",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:32+00:00",
-          "size": 7413586,
-          "digest": "sha256:42b1823eff666edcac57a47cc06abc193db8475411a8f628d61a7e7ae420d7fb"
+          "buildtime": "2026-12-26T12:40:15+00:00",
+          "size": 7413824,
+          "digest": "sha256:fc3cd922d04da7f2afce018d54a2fcbb6ef05ce1808252c2a5f306c8c121582e"
         },
         {
           "r.platform": "x86_64-w64-mingw32",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 11129245,
-          "digest": "sha256:b35cd1b33008f2440992c9fcb53d621ac8a47165792a397f74b626bbe774ab42"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 11128362,
+          "digest": "sha256:d372f36134836e9daf1836c9ac3198fbe654b6d54a9f8e7184c7c4b78590c412"
         },
         {
           "r.platform": "x86_64--netbsd",
@@ -603,9 +603,9 @@
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10662695,
-          "digest": "sha256:0b89d30b650c736b82423edda2419a33fcac3709db5eb3e3dc4a188b0d78571f"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10662848,
+          "digest": "sha256:753f3b06c09fe4dba684798aadf502c6b066384edbb18276be30a96147952d1a"
         },
         {
           "r.platform": "amd64-portbld-freebsd15.0",
@@ -630,261 +630,261 @@
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:32+00:00",
-          "size": 7409551,
-          "digest": "sha256:81eb87b6b723d196cbbd745827b4b1ea9bad12e0e2a42574cf57f1d786457d33"
+          "buildtime": "2026-12-26T12:40:15+00:00",
+          "size": 7410043,
+          "digest": "sha256:9e9c161352e805b35966af583d629a31e1a43b47fa0fd4a8861eff0a1d75171d"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9867565,
-          "digest": "sha256:eabaf3e09989314027af5f45d5fdaa10b125446019ca2ce7195b7140309724c3"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9870475,
+          "digest": "sha256:2ebb69776b3c6b2a86bb509038ba297ba10f918c41503589175ead1ba97a3310"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10151888,
-          "digest": "sha256:32eca0b46d0d7783b9becf8cce130856400d75a5907c8016122868f255f19e2d"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10151169,
+          "digest": "sha256:1b487ec326530abb6506075371e3683dd4964f5b23a6b01851c856106a40bec2"
         },
         {
           "r.platform": "x86_64-portbld-freebsd14.4",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7244838,
-          "digest": "sha256:b90aa44c3c5763db38f7ffcedb01a7ee689842fdd04a848261605f77c69acb86"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7244864,
+          "digest": "sha256:f62fdea89dfc505eb768a932c085444cf88aaf85b28a16b1ed8579dc8b83a571"
         },
         {
           "r.platform": "x86_64-apple-darwin20",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7476670,
-          "digest": "sha256:11fd93088f8918a870f282da7e61731e1607b3d9a63417bddee59f06cfa9f130"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7476716,
+          "digest": "sha256:c3047199b3a34f1ce6a5ad0496488d36a2a11fc9613c2f527d030917f192ae17"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "3.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10238088,
-          "digest": "sha256:59aebf95296b2c77636b831b90f1a3a85ca9ab0e1378d9b7c7498bd1597f2037"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10238481,
+          "digest": "sha256:f42c4a7797c2525cf3712fce96ea41d6171346c62713b455bc439c7741f4ad2e"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10237205,
-          "digest": "sha256:7a5637a2614da00e2745e9c30f65bace9bfe11f31b8607f2f470d115dda3589c"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10236616,
+          "digest": "sha256:de8964aac5fdc70252e574e361aed12ec336dfdc69cf431b43be385fb3c746f0"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10238604,
-          "digest": "sha256:e33836ca89d3d1c6b4f1f1869e5061f8badababc2cef9178d8bdca3f63aa277a"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10240171,
+          "digest": "sha256:095088c8a1efe23502708ff54d0d5d180ad2bab6def09d01f4b5c1a70d8c49de"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10238747,
-          "digest": "sha256:67651d1ac0d22e0c4546941e077d97af61f9fe1b36b83f541267a99628609418"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10235659,
+          "digest": "sha256:3c0f7c72471eb80d06bb0f7b783802a531fed112301db9b4e3e9c2fc3e89506c"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10235645,
-          "digest": "sha256:55f4c27341be0a94aea005ff72b7de42c6b946f4d36084b5306841154e941f20"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10234994,
+          "digest": "sha256:d5b4e79484bce57925b8b0a2bbdceca5dc9963df9ccb90744dab9a057ff3535c"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10239373,
-          "digest": "sha256:1922373a664b45dca2d6bce0cc12c2e4ea81a472a5d95980b24b726d9dd32041"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10239113,
+          "digest": "sha256:1d3d6d2e92301b23439c3c6977f64f925731813576b08ea8c8f13711f1ec625e"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10249001,
-          "digest": "sha256:d6d5156922fefc5ef81c6fe2f1fe6b59b71c0cf9096e4b30919d1aae5d62733f"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10249516,
+          "digest": "sha256:3f60b6d3810019fd7e45cacfcab38d85d5afbb1b8e53e0e119d9db180a18645c"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
+          "buildtime": "2026-12-26T12:40:14+00:00",
           "size": 10251412,
-          "digest": "sha256:7e2a8fe33659862d03b5103bb934d559ae978138009fa6a57b6d5639ba7f6b1f"
+          "digest": "sha256:4afda67e12ce0e14daf9e6433dc504ead1e2514753e8c19023fe3f19f99f1e0c"
         },
         {
           "r.platform": "aarch64-unknown-linux-gnu",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10236089,
-          "digest": "sha256:289fd76d59f7135213dd6786a6102d207d1bab24a1c7ebe7206d88bc7b36a787"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10236978,
+          "digest": "sha256:bd0ec593a21eda978cad676a49abecad06330cb11ed177336c5a888a16523839"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "3.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10285345,
-          "digest": "sha256:fdc0b6fcd2126fcc125ec7467d94aed5aaa034ca5d690f127d2b559630576a14"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10292231,
+          "digest": "sha256:7bf345062c1a24b1a8e40f1d41fcfc4c03c7922a638ba6a11c18ca0366d6548d"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.0",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10274554,
-          "digest": "sha256:01f25560babf1b1f5a29f22d79415b97b98753cfca95091fa09f0e1cd33046c3"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10286724,
+          "digest": "sha256:f7e1c032f8d8f89c3c03106f974292eabc77fdf6218a704781c6cb63d1ebb295"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.1",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10285882,
-          "digest": "sha256:544203411b583aebddf3bfefd3ce9620c80d3fca8b52f300583bfd92e3b3575f"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10291204,
+          "digest": "sha256:3cf7a5b0207279f34c0595a42f5ace6ba2501e9f72905547abd00ba0673f93aa"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.2",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10284406,
-          "digest": "sha256:e9c85f91b7f866dbbdb991e0374ae470b8174d146641cf48bc52a045a88fae38"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10288749,
+          "digest": "sha256:f48aff0fc56ff933b2699beb28c3020c04b99bd836078178c948ebcc156cddab"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.3",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10283626,
-          "digest": "sha256:c463f3e8a4091f92a743dea34ac1967e55cbba4993c0603f106239b5c44884bb"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10283415,
+          "digest": "sha256:377c68edfffc46c4a0eb34c7cf9c0780e9b01ded6d55fbbcdaa91a410c920285"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.4",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10288503,
-          "digest": "sha256:d1920c1c2fe3e8e1088719d6dc7cd5517c3a0dc5e2b3d9b3dc0706fadffba5b7"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10288356,
+          "digest": "sha256:937056f219e9b6af8a96d8db5143e84f9e4eeda4f1d092653d6d5809350f1b71"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10294857,
-          "digest": "sha256:0782c26b7eb4ee6e5b4f4347531d74ccd629da83370138d58b8ee7988b7e0769"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10294920,
+          "digest": "sha256:f9a7bd23335a4e757bb193419a4073df04d1e69d1754703c816dd07b011e6aa3"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10296844,
-          "digest": "sha256:d98cefce0b63fb8c3daf6366aa5395d94ba2b3f5f48f8adcd696a49b8d9d4f0c"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 10297013,
+          "digest": "sha256:cc2117d9b89e55a7cb80c95fab3d28d1aa10cabd4a69a0ed26b0252853946ae9"
         },
         {
           "r.platform": "x86_64-pc-linux-gnu",
           "r.version": "4.7",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10285349,
-          "digest": "sha256:8f00d4e83893d345c90ceddbe27c1af63b4f70409c8681401b85a8abffdca468"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10283959,
+          "digest": "sha256:bab577147bd8f768a7be808c96d4e69e0bc2be93e34202ef42080c3144f41faa"
         },
         {
           "r.platform": "aarch64-unknown-linux-musl",
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 10169569,
-          "digest": "sha256:e3a1ec3e39acc88a69f70b8b366f848af0bd050d0fa01260d5a4827b341d2a80"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 10168660,
+          "digest": "sha256:5b5e6ee70a27b0ea22a435a81d75a46e62aa48a7d6a69b5153953ed187eac943"
         },
         {
           "r.platform": "x86_64-pc-linux-musl",
           "r.version": "3.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:31+00:00",
-          "size": 9876910,
-          "digest": "sha256:0cbe0a08feda2989193ed0bf593df58806a1d4ebed1ad3f6318bc1606391b4ce"
+          "buildtime": "2026-12-26T12:40:14+00:00",
+          "size": 9880504,
+          "digest": "sha256:4802eab8efb726d3b59d70cba3d7490f336d9920bb262f389a356ec80bdf1824"
         },
         {
           "r.platform": "x86_64--netbsd",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7144797,
-          "digest": "sha256:a744daef8ec410458e4abcb19418f910d2d59bd4dadd38f80f085a72172df215"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7147276,
+          "digest": "sha256:b7964395a5ec392cb2b40ca01de6480da759ab529b3b5c0c76b584b7533629f4"
         },
         {
           "r.platform": "x86_64-unknown-openbsd7.9",
           "r.version": "4.5",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7268995,
-          "digest": "sha256:d0f4c58d1091fb3b8c1078c7814db40d76cf3d58635599082c4e563d2fa3775d"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7269109,
+          "digest": "sha256:af775d6b94b9ab01848543a3b890c2a7f816a04ec86ee4b9b9eb5680bf4e34ce"
         },
         {
           "r.platform": "x86_64-portbld-freebsd15.1",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7239412,
-          "digest": "sha256:ccac1c98b0816d7572ae9e16172c6a1e5545a6900c5d85ea49bade6d122c9761"
+          "buildtime": "2026-12-26T12:40:13+00:00",
+          "size": 7239453,
+          "digest": "sha256:723904589b5ba99669ef755f95b8ba4edb4fbac2ed0f7de7fe973b75d365bdbb"
         },
         {
           "r.platform": "x86_64-portbld-dragonfly6.4",
           "r.version": "4.6",
           "pak.version": "0.11.2.9000",
           "pak.revision": "TODO",
-          "buildtime": "2026-12-25T13:21:30+00:00",
-          "size": 7197564,
-          "digest": "sha256:efee53a9cf4d10bc8c3b6e160d13ba2771c754b087e6ebcc236b6b4626e64479"
+          "buildtime": "2026-12-26T12:40:12+00:00",
+          "size": 7196934,
+          "digest": "sha256:e43d07f320766f625590423e1afd02cd5597c192c6d8f8a4a12014e00037c770"
         }
       ]
     },
